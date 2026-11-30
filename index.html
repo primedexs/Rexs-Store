@@ -1,1 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rexs Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="orb one"></div>
+  <div class="orb two"></div>
 
+  <header class="hero">
+    <h1 class="logo">Rexs Store</h1>
+    <div class="line"></div>
+    <p class="tagline">Katalog pilihan, kualitas terbaik</p>
+  </header>
+
+  <main>
+    <h2 class="section-title">Katalog <span>Kategori</span></h2>
+
+    <form class="add-form" id="addForm">
+      <input type="text" id="catInput" placeholder="Nama kategori baru..." maxlength="40" autocomplete="off" required />
+      <button type="submit" class="btn-gold">+ Tambah</button>
+    </form>
+
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Belum ada kategori. Tambahkan kategori pertamamu di atas.</p>
+  </main>
+
+  <footer>&copy; 2026 Rexs Store. All rights reserved.</footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
