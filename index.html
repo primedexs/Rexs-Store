@@ -21,14 +21,23 @@
   </header>
 
   <main>
-    <h2 class="section-title">Katalog <span>Kategori</span></h2>
-
-    <form class="add-form" id="addForm">
+    <h2 class="section-title">Tambah <span>Kategori</span></h2>
+    <form class="add-form" id="catForm">
       <input type="text" id="catInput" placeholder="Nama kategori baru..." maxlength="40" autocomplete="off" required />
-      <button type="submit" class="btn-gold">+ Tambah</button>
+      <button type="submit" class="btn-gold">+ Kategori</button>
     </form>
 
-    <div class="grid" id="grid"></div>
+    <h2 class="section-title">Tambah <span>Produk</span></h2>
+    <form class="add-form" id="prodForm">
+      <select id="prodCat" required></select>
+      <input type="text" id="prodName" placeholder="Nama produk" maxlength="60" autocomplete="off" required />
+      <input type="number" id="prodPrice" placeholder="Harga (Rp)" min="0" step="1" required />
+      <input type="url" id="prodImage" placeholder="Link gambar (opsional)" />
+      <button type="submit" class="btn-gold">+ Produk</button>
+    </form>
+
+    <h2 class="section-title">Katalog <span>Toko</span></h2>
+    <div id="catalog"></div>
     <p class="empty" id="empty" hidden>Belum ada kategori. Tambahkan kategori pertamamu di atas.</p>
   </main>
 
@@ -37,4 +46,3 @@
   <script src="js/script.js"></script>
 </body>
 </html>
-
